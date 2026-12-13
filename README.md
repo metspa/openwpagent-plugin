@@ -19,7 +19,7 @@ One MCP server and four skills.
 
 ## Tools
 
-The plugin connects to `https://app.openwpagent.com/api/mcp` and uses three tools:
+The plugin connects to `https://app.openwpagent.com/api/public/mcp` and uses three tools:
 
 - `audit_wordpress_site`
 - `audit_seo_discoverability`
@@ -32,7 +32,7 @@ Each takes the same two inputs:
 | `website_url` | string | The public homepage URL or domain to review. |
 | `authorized_to_review` | boolean | Must be `true`. Set it only when you own, manage, or have permission to review the site. |
 
-The server also lists OpenWPAgent account tools, such as `list_sites` and `update_post`. Those need an OpenWPAgent sign-in. This plugin sends no credentials, so calls to them are refused with `unauthorized`, and none of the skills use them.
+This endpoint serves those three tools and nothing else. It needs no sign-in and ignores any `Authorization` header. OpenWPAgent account tools, such as `list_sites` and `update_post`, live on a separate endpoint that needs a sign-in, and this plugin does not use them.
 
 The tools are rate limited. If you get a rate-limit message, wait a few minutes and try again.
 
@@ -80,12 +80,12 @@ You need Node 20 or later.
 2. Check the live endpoint. No session header or sign-in is needed:
 
    ```bash
-   curl -s -X POST https://app.openwpagent.com/api/mcp \
+   curl -s -X POST https://app.openwpagent.com/api/public/mcp \
      -H "Content-Type: application/json" \
      -H "Accept: application/json, text/event-stream" \
      -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"local-test","version":"1.0.0"}}}'
 
-   curl -s -X POST https://app.openwpagent.com/api/mcp \
+   curl -s -X POST https://app.openwpagent.com/api/public/mcp \
      -H "Content-Type: application/json" \
      -H "Accept: application/json, text/event-stream" \
      -d '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}'

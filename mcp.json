@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "openwpagent": {
-      "url": "https://app.openwpagent.com/api/mcp"
+      "url": "https://app.openwpagent.com/api/public/mcp"
     }
   }
 }

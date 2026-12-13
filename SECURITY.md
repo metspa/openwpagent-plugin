@@ -9,7 +9,7 @@ We aim to reply within three business days.
 ## What is in scope
 
 - This repository: the plugin manifest, `mcp.json`, the skills and the validation script.
-- The public MCP endpoint the plugin connects to, `https://app.openwpagent.com/api/mcp`.
+- The public MCP endpoint the plugin connects to, `https://app.openwpagent.com/api/public/mcp`.
 
 ## What the plugin does and does not do
 
