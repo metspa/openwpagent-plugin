@@ -7,10 +7,11 @@
     "name": "OpenWPAgent",
     "email": "support@openwpagent.com"
   },
-  "homepage": "https://openwpagent.com/chatgpt-app",
+  "homepage": "https://openwpagent.com",
   "repository": "https://github.com/metspa/openwpagent-plugin",
-  "license": "GPL-2.0-or-later",
+  "license": "MIT",
   "logo": "assets/logo.png",
+  "category": "Developer Tools",
   "keywords": [
     "wordpress",
     "woocommerce",

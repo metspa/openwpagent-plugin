@@ -62,7 +62,7 @@ The agent asks you to confirm you are authorized before it runs anything, unless
 - The tools do not log in to WordPress, do not read Search Console or analytics data, and do not change the site.
 - Privacy policy: https://openwpagent.com/privacy
 - Terms: https://openwpagent.com/terms
-- About the service: https://openwpagent.com/chatgpt-app
+- About the service: https://openwpagent.com
 
 ## Test locally
 
@@ -106,4 +106,4 @@ Email support@openwpagent.com. For security problems, see [SECURITY.md](SECURITY
 
 ## License
 
-GPL-2.0-or-later. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
