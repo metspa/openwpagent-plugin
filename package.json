@@ -1,8 +1,8 @@
 {
-  "name": "openwpagent-grok-plugin",
+  "name": "openwpagent-plugin",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenWP Agent plugin: read-only WordPress and WooCommerce audits over MCP.",
+  "description": "OpenWPAgent plugin: read-only WordPress and WooCommerce audits over MCP.",
   "license": "GPL-2.0-or-later",
   "type": "module",
   "engines": {

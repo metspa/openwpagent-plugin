@@ -1,6 +1,4 @@
-# OpenWP Agent
-
-<!-- TODO before publishing: replace <OWNER> here and in .cursor-plugin/plugin.json with the GitHub account that hosts this repo. -->
+# OpenWPAgent
 
 A plugin that lets your coding agent run read-only audits of a public WordPress or WooCommerce site: technical health, SEO and AI-discoverability, and homepage design.
 
@@ -38,12 +36,12 @@ The tools are rate limited. If you get a rate-limit message, wait a few minutes 
 
 ## Install
 
-From the marketplace: search for **OpenWP Agent** and install it. (Not listed yet. This line will be updated when it is.)
+From the marketplace: search for **OpenWPAgent** and install it. (Not listed yet. This line will be updated when it is.)
 
 From source:
 
 ```bash
-git clone https://github.com/<OWNER>/openwpagent-grok-plugin.git
+git clone https://github.com/metspa/openwpagent-plugin.git
 ```
 
 Then copy the folder into your local plugins directory as described under [Test locally](#test-locally).

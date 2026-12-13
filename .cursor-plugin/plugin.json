@@ -1,6 +1,6 @@
 {
   "name": "openwpagent",
-  "displayName": "OpenWP Agent",
+  "displayName": "OpenWPAgent",
   "description": "Read-only WordPress and WooCommerce health, SEO and AI-discoverability, and homepage design reviews. No credentials needed, and nothing on the site is changed.",
   "version": "1.0.0",
   "author": {
@@ -8,7 +8,7 @@
     "email": "support@openwpagent.com"
   },
   "homepage": "https://openwpagent.com/chatgpt-app",
-  "repository": "https://github.com/<OWNER>/openwpagent-grok-plugin",
+  "repository": "https://github.com/metspa/openwpagent-plugin",
   "license": "GPL-2.0-or-later",
   "logo": "assets/logo.png",
   "keywords": [
